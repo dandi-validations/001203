@@ -1,0 +1,741 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:50:42,509 [    INFO] Validating 706 files
+2026-12-20 12:50:54,522 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:54,676 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:56,057 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:56,073 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:56,834 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:57,050 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:57,103 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:50:57,301 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:51:00,156 [    INFO] [1/706] sub-J895-Day4-RoomB-unconditioned/sub-J895-Day4-RoomB-unconditioned_ses-J895-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:00,747 [    INFO] [2/706] sub-K029-Day4-RoomA-unconditioned/sub-K029-Day4-RoomA-unconditioned_ses-K029-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:01,077 [    INFO] [3/706] sub-G4B3-K029-L-DISC5/sub-G4B3-K029-L-DISC5_ses-G4B3-K029_image+ophys.nwb: 3 issues
+2026-12-20 12:51:01,714 [    INFO] [4/706] sub-G1B2-J904-L-DISC6/sub-G1B2-J904-L-DISC6_ses-G1B2-J904_image+ophys.nwb: 3 issues
+2026-12-20 12:51:02,252 [    INFO] [5/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys.nwb: 33 issues
+2026-12-20 12:51:02,357 [    INFO] [6/706] sub-3016-20180810-donkeyDiscD4/sub-3016-20180810-donkeyDiscD4_ses-3016-2018-08-10-10-12-17-donkeyDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:51:02,652 [    INFO] [7/706] sub-G3B3-K047-L-DISC5/sub-G3B3-K047-L-DISC5_ses-G3B3-K047_image+ophys.nwb: 3 issues
+2026-12-20 12:51:09,470 [    INFO] [8/706] sub-CeA-NPX-05/sub-CeA-NPX-05_ses-20221222-Disc-NPX4-NPX5-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:51:10,084 [    INFO] [9/706] sub-K008-CFCD4-B4-u-unconditioned/sub-K008-CFCD4-B4-u-unconditioned_ses-K008-CFCD4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:10,160 [    INFO] [10/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys.nwb: 33 issues
+2026-12-20 12:51:10,792 [    INFO] [11/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys.nwb: 33 issues
+2026-12-20 12:51:11,420 [    INFO] [12/706] sub-G1B4-K035-R-DISC4/sub-G1B4-K035-R-DISC4_ses-G1B4-K035_image+ophys.nwb: 3 issues
+2026-12-20 12:51:12,106 [    INFO] [13/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys.nwb: 33 issues
+2026-12-20 12:51:12,566 [    INFO] [14/706] sub-K047-Day4-RoomA-unconditioned/sub-K047-Day4-RoomA-unconditioned_ses-K047-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:13,017 [    INFO] [15/706] sub-J917-Day4-RoomB-unconditioned/sub-J917-Day4-RoomB-unconditioned_ses-J917-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:18,475 [    INFO] [16/706] sub-K010-Day4-RoomA-unconditioned/sub-K010-Day4-RoomA-unconditioned_ses-K010-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:19,534 [    INFO] [17/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys.nwb: 33 issues
+2026-12-20 12:51:19,942 [    INFO] [18/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys.nwb: 33 issues
+2026-12-20 12:51:21,308 [    INFO] [19/706] sub-CeA-NPX-01/sub-CeA-NPX-01_ses-20221220-Disc-NPX1-NPX2-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:51:21,504 [    INFO] [20/706] sub-K035-Day4-RoomA-conditioned/sub-K035-Day4-RoomA-conditioned_ses-K035-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:21,622 [    INFO] [21/706] sub-G1B3-K033-R-DISC6/sub-G1B3-K033-R-DISC6_ses-G1B3-K033_image+ophys.nwb: 3 issues
+2026-12-20 12:51:22,386 [    INFO] [22/706] sub-K054-Day4-RoomA-conditioned/sub-K054-Day4-RoomA-conditioned_ses-K054-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:22,745 [    INFO] [23/706] sub-J917-Day4-RoomA-conditioned/sub-J917-Day4-RoomA-conditioned_ses-J917-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:28,580 [    INFO] [24/706] sub-K047-Day4-RoomB-conditioned/sub-K047-Day4-RoomB-conditioned_ses-K047-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:29,197 [    INFO] [25/706] sub-K008-CFCD4-A3-c-conditioned/sub-K008-CFCD4-A3-c-conditioned_ses-K008-CFCD4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:30,063 [    INFO] [26/706] sub-G2B2-J917-R-DISC6/sub-G2B2-J917-R-DISC6_ses-G2B2-J917_image+ophys.nwb: 3 issues
+2026-12-20 12:51:32,029 [    INFO] [27/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys.nwb: 42 issues
+2026-12-20 12:51:33,292 [    INFO] [28/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys.nwb: 33 issues
+2026-12-20 12:51:34,198 [    INFO] [29/706] sub-CeA-NPX-04/sub-CeA-NPX-04_ses-20221222-Disc-NPX4-NPX5-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:51:35,626 [    INFO] [30/706] sub-C3-J670-Disc7Unp/sub-C3-J670-Disc7Unp_ses-20211013T000000_image.nwb: 1 issue
+2026-12-20 12:51:40,500 [    INFO] [31/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys.nwb: 42 issues
+2026-12-20 12:51:41,381 [    INFO] [32/706] sub-Ast-NPX-07/sub-Ast-NPX-07_ses-Disc4-NPX6-NPX7-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:51:41,490 [    INFO] [33/706] sub-Ast-NPX-09/sub-Ast-NPX-09_ses-Disc6-NPX8-NPX9-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:51:44,995 [    INFO] [34/706] sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:51:47,795 [    INFO] [35/706] sub-Ast-NPX-08/sub-Ast-NPX-08_ses-Disc6-NPX8-NPX9-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:51:50,393 [    INFO] [36/706] sub-7008-20190718-ikariDiscD4/sub-7008-20190718-ikariDiscD4_ses-7008-2019-07-18-16-31-46-ikariDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:51:50,972 [    INFO] [37/706] sub-J895-Day4-RoomA-conditioned/sub-J895-Day4-RoomA-conditioned_ses-J895-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:56,616 [    INFO] [38/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys.nwb: 42 issues
+2026-12-20 12:51:57,368 [    INFO] [39/706] sub-3024-20180810-ishmaelDiscD4/sub-3024-20180810-ishmaelDiscD4_ses-3024-2018-08-10-13-45-52-ishmaelDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:51:57,929 [    INFO] [40/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys.nwb: 42 issues
+2026-12-20 12:51:58,120 [    INFO] [41/706] sub-K035-Day4-RoomB-unconditioned/sub-K035-Day4-RoomB-unconditioned_ses-K035-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:58,170 [    INFO] [42/706] sub-K054-Day4-RoomB-unconditioned/sub-K054-Day4-RoomB-unconditioned_ses-K054-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:51:58,734 [    INFO] [43/706] sub-G1B1-J895-R-DISC4/sub-G1B1-J895-R-DISC4_ses-G1B1-J895_image+ophys.nwb: 3 issues
+2026-12-20 12:51:59,796 [    INFO] [44/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys.nwb: 33 issues
+2026-12-20 12:52:00,298 [    INFO] [45/706] sub-J908-Day4-RoomB-conditioned/sub-J908-Day4-RoomB-conditioned_ses-J908-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:06,859 [    INFO] [46/706] sub-7001-20190718-ichimokuDiscD4/sub-7001-20190718-ichimokuDiscD4_ses-7001-2019-07-18-09-12-26-ichimokuDiscD4_ecephys+image.nwb: 1 issue
+2026-12-20 12:52:07,559 [    INFO] [47/706] sub-K010-Day4-RoomB-conditioned/sub-K010-Day4-RoomB-conditioned_ses-K010-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:08,132 [    INFO] [48/706] sub-3026-20181129-dengDiscD3/sub-3026-20181129-dengDiscD3_ses-3026-2018-11-29-10-35-46-dengDiscD3_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:08,526 [    INFO] [49/706] sub-6197-20190718-daijobuDiscD4/sub-6197-20190718-daijobuDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:09,570 [    INFO] [50/706] sub-G4B1-K010-R-DISC4/sub-G4B1-K010-R-DISC4_ses-G4B1-K010_image+ophys.nwb: 3 issues
+2026-12-20 12:52:09,696 [    INFO] [51/706] sub-6197-20190718-daijobuDiscD4/sub-6197-20190718-daijobuDiscD4_ses-6197-2019-07-18-16-31-26-daijobuDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:12,546 [    INFO] [52/706] sub-Ast-NPX-03/sub-Ast-NPX-03_ses-Disc4-NPX3-NPX4-NPX5-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:52:14,818 [    INFO] [53/706] sub-Ast-NPX-05/sub-Ast-NPX-05_ses-Disc4-NPX3-NPX4-NPX5-g0-imec2_ecephys.nwb: 1 issue
+2026-12-20 12:52:16,494 [    INFO] [54/706] sub-3029-20181128-iouxioDiscD2/sub-3029-20181128-iouxioDiscD2_ses-3029-2018-11-28-09-30-15-iouxioDiscD2_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:18,626 [    INFO] [55/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys.nwb: 39 issues
+2026-12-20 12:52:22,087 [    INFO] [56/706] sub-K008-Disc4/sub-K008-Disc4_ses-K008-Disc4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:22,206 [    INFO] [57/706] sub-3012-20180810-innerpeaceDiscD4/sub-3012-20180810-innerpeaceDiscD4_ses-3012-2018-08-10-10-14-20-innerpeaceDiscD4_ecephys+image.nwb: 1 issue
+2026-12-20 12:52:22,484 [    INFO] [58/706] sub-J907-Day4-RoomB-conditioned/sub-J907-Day4-RoomB-conditioned_ses-J907-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:22,617 [    INFO] [59/706] sub-3014-20180626-illidanDiscD4/sub-3014-20180626-illidanDiscD4_ses-3014-2018-06-26-14-21-37-illidanDiscD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:24,617 [    INFO] [60/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys.nwb: 33 issues
+2026-12-20 12:52:24,961 [    INFO] [61/706] sub-G2B3-K036-L-DISC4/sub-G2B3-K036-L-DISC4_ses-G2B3-K036_image+ophys.nwb: 3 issues
+2026-12-20 12:52:25,648 [    INFO] [62/706] sub-G2B1-J915-R-DISC4/sub-G2B1-J915-R-DISC4_ses-G2B1-J915_image+ophys.nwb: 3 issues
+2026-12-20 12:52:26,726 [    INFO] [63/706] sub-7049-20190914-ivyDiscD4/sub-7049-20190914-ivyDiscD4_ses-7049-2019-09-14-12-12-10-ivyDISCD4_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:30,412 [    INFO] [64/706] sub-Ast-NPX-11/sub-Ast-NPX-11_ses-Disc5-NPX10-NPX11-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:52:32,609 [    INFO] [65/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys.nwb: 43 issues
+2026-12-20 12:52:33,275 [    INFO] [66/706] sub-J933-Disc4/sub-J933-Disc4_ses-J933-Disc4_image+ophys.nwb: 5 issues
+2026-12-20 12:52:33,366 [    INFO] [67/706] sub-G2B4-K054-R-DISC5/sub-G2B4-K054-R-DISC5_ses-G2B4-K054_image+ophys.nwb: 3 issues
+2026-12-20 12:52:34,595 [    INFO] [68/706] sub-J933-Disc4/sub-J933-Disc4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:36,200 [    INFO] [69/706] sub-J904-Day4-RoomA-conditioned/sub-J904-Day4-RoomA-conditioned_ses-J904-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:36,990 [    INFO] [70/706] sub-6253-20190913-daisyDISCD3/sub-6253-20190913-daisyDISCD3_ses-6253-2019-09-13-15-57-32-daisyDISCD3_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:39,390 [    INFO] [71/706] sub-CeA-NPX-02/sub-CeA-NPX-02_ses-20221220-Disc-NPX1-NPX2-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:52:40,391 [    INFO] [72/706] sub-G3B4-J907-R-DISC4/sub-G3B4-J907-R-DISC4_ses-G3B4-J907_image+ophys.nwb: 3 issues
+2026-12-20 12:52:43,691 [    INFO] [73/706] sub-6429-20191016-durianDiscD5/sub-6429-20191016-durianDiscD5_ses-6429-2019-10-16-17-03-07-durianDiscD5_ecephys+image.nwb: 2 issues
+2026-12-20 12:52:44,819 [    INFO] [74/706] sub-Ast-NPX-04/sub-Ast-NPX-04_ses-Disc4-NPX3-NPX4-NPX5-g0-imec1_ecephys.nwb: 1 issue
+2026-12-20 12:52:44,955 [    INFO] [75/706] sub-G4B2-J919-L-DISC6/sub-G4B2-J919-L-DISC6_ses-G4B2-J919_image+ophys.nwb: 3 issues
+2026-12-20 12:52:47,948 [    INFO] [76/706] sub-Ast-NPX-06/sub-Ast-NPX-06_ses-Disc4-NPX6-NPX7-g0-imec0_ecephys.nwb: 1 issue
+2026-12-20 12:52:48,047 [    INFO] [77/706] sub-J932-Disc6/sub-J932-Disc6_ses-J932-Disc6_image+ophys.nwb: 3 issues
+2026-12-20 12:52:48,084 [    INFO] [78/706] sub-J895-Day4-RoomB-unconditioned/sub-J895-Day4-RoomB-unconditioned_ses-J895-Day4_image+ophys/010a31e2-b4f4-4df2-88da-9af1d337a8b9_external_file_0.mp4: OK
+2026-12-20 12:52:48,167 [    INFO] [79/706] sub-G4B3-K029-L-DISC5/sub-G4B3-K029-L-DISC5_ses-G4B3-K029_image+ophys/689110a8-13f5-41a1-9297-051cc0f9baa6_external_file_0.mp4: OK
+2026-12-20 12:52:48,256 [    INFO] [80/706] sub-K029-Day4-RoomA-unconditioned/sub-K029-Day4-RoomA-unconditioned_ses-K029-Day4_image+ophys/96d2ea8b-b303-498f-8909-4809846213b2_external_file_0.mp4: OK
+2026-12-20 12:52:50,955 [    INFO] [81/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys.nwb: 42 issues
+2026-12-20 12:52:51,056 [    INFO] [82/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_14.avi: OK
+2026-12-20 12:52:51,092 [    INFO] [83/706] sub-J904-Day4-RoomB-unconditioned/sub-J904-Day4-RoomB-unconditioned_ses-J904-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:51,748 [    INFO] [84/706] sub-J908-Day4-RoomA-unconditioned/sub-J908-Day4-RoomA-unconditioned_ses-J908-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:51,821 [    INFO] [85/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_10.avi: OK
+2026-12-20 12:52:51,911 [    INFO] [86/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_29.avi: OK
+2026-12-20 12:52:53,075 [    INFO] [87/706] sub-J907-Day4-RoomA-unconditioned/sub-J907-Day4-RoomA-unconditioned_ses-J907-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:53,142 [    INFO] [88/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_18.avi: OK
+2026-12-20 12:52:53,609 [    INFO] [89/706] sub-K029-Day4-RoomB-conditioned/sub-K029-Day4-RoomB-conditioned_ses-K029-Day4_image+ophys.nwb: 3 issues
+2026-12-20 12:52:53,676 [    INFO] [90/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_23.avi: OK
+2026-12-20 12:52:55,033 [    INFO] [91/706] sub-G3B2-J908-R-DISC5/sub-G3B2-J908-R-DISC5_ses-G3B2-J908_image+ophys.nwb: 3 issues
+2026-12-20 12:52:55,099 [    INFO] [92/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_3.avi: OK
+2026-12-20 12:52:55,169 [    INFO] [93/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_12.avi: OK
+2026-12-20 12:52:55,239 [    INFO] [94/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_22.avi: OK
+2026-12-20 12:52:55,309 [    INFO] [95/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_1.avi: OK
+2026-12-20 12:52:55,380 [    INFO] [96/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_6.avi: OK
+2026-12-20 12:52:55,450 [    INFO] [97/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_4.avi: OK
+2026-12-20 12:52:55,522 [    INFO] [98/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_25.avi: OK
+2026-12-20 12:52:55,591 [    INFO] [99/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_27.avi: OK
+2026-12-20 12:52:55,661 [    INFO] [100/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_2.avi: OK
+2026-12-20 12:52:55,731 [    INFO] [101/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_13.avi: OK
+2026-12-20 12:52:55,807 [    INFO] [102/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_5.avi: OK
+2026-12-20 12:52:55,876 [    INFO] [103/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/dfa9a4ce-34b5-42c7-b108-a4c41f82a974_external_file_0.mp4: OK
+2026-12-20 12:52:55,951 [    INFO] [104/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_20.avi: OK
+2026-12-20 12:52:56,028 [    INFO] [105/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_16.avi: OK
+2026-12-20 12:52:56,102 [    INFO] [106/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_26.avi: OK
+2026-12-20 12:52:56,173 [    INFO] [107/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_21.avi: OK
+2026-12-20 12:52:56,244 [    INFO] [108/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_11.avi: OK
+2026-12-20 12:52:56,314 [    INFO] [109/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_19.avi: OK
+2026-12-20 12:52:56,386 [    INFO] [110/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_28.avi: OK
+2026-12-20 12:52:56,461 [    INFO] [111/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_17.avi: OK
+2026-12-20 12:52:56,535 [    INFO] [112/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_24.avi: OK
+2026-12-20 12:52:56,609 [    INFO] [113/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_0.avi: OK
+2026-12-20 12:52:56,680 [    INFO] [114/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_7.avi: OK
+2026-12-20 12:52:56,754 [    INFO] [115/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_8.avi: OK
+2026-12-20 12:52:56,828 [    INFO] [116/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_9.avi: OK
+2026-12-20 12:52:56,901 [    INFO] [117/706] sub-C6-J588-Disc5/sub-C6-J588-Disc5_ses-C6-J588-Disc5_image+ophys/722089e2-1e2e-42c4-8b99-ee448a041609_external_file_15.avi: OK
+2026-12-20 12:52:56,976 [    INFO] [118/706] sub-G1B2-J904-L-DISC6/sub-G1B2-J904-L-DISC6_ses-G1B2-J904_image+ophys/a55de389-e2a0-4e96-af25-d7bf7283e7b4_external_file_0.mp4: OK
+2026-12-20 12:52:57,050 [    INFO] [119/706] sub-G3B3-K047-L-DISC5/sub-G3B3-K047-L-DISC5_ses-G3B3-K047_image+ophys/79fbbdcf-f65f-4671-9bc0-7eb58a1bbc12_external_file_0.mp4: OK
+2026-12-20 12:52:57,122 [    INFO] [120/706] sub-3016-20180810-donkeyDiscD4/sub-3016-20180810-donkeyDiscD4_ses-3016-2018-08-10-10-12-17-donkeyDiscD4_ecephys+image/72c5f5cb-ac71-46e0-99b6-b6d5abb20e24_external_file_0.mp4: OK
+2026-12-20 12:52:57,191 [    INFO] [121/706] sub-3016-20180810-donkeyDiscD4/sub-3016-20180810-donkeyDiscD4_ses-3016-2018-08-10-10-12-17-donkeyDiscD4_ecephys+image/b5c9dc2c-7a94-45b1-9023-d75fa8e12faf_external_file_0.mp4: OK
+2026-12-20 12:52:57,264 [    INFO] [122/706] sub-G1B4-K035-R-DISC4/sub-G1B4-K035-R-DISC4_ses-G1B4-K035_image+ophys/f9bed8f7-1aef-488f-9b8a-1703a6fb2633_external_file_0.mp4: OK
+2026-12-20 12:52:57,338 [    INFO] [123/706] sub-K008-CFCD4-B4-u-unconditioned/sub-K008-CFCD4-B4-u-unconditioned_ses-K008-CFCD4_image+ophys/8c41a8c5-326e-427b-87c4-0ec10323e61e_external_file_0.mp4: OK
+2026-12-20 12:52:57,410 [    INFO] [124/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_6.avi: OK
+2026-12-20 12:52:57,481 [    INFO] [125/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_22.avi: OK
+2026-12-20 12:52:57,550 [    INFO] [126/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_23.avi: OK
+2026-12-20 12:52:57,622 [    INFO] [127/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_15.avi: OK
+2026-12-20 12:52:57,692 [    INFO] [128/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_11.avi: OK
+2026-12-20 12:52:57,764 [    INFO] [129/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_29.avi: OK
+2026-12-20 12:52:57,833 [    INFO] [130/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_28.avi: OK
+2026-12-20 12:52:57,903 [    INFO] [131/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_19.avi: OK
+2026-12-20 12:52:57,974 [    INFO] [132/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_13.avi: OK
+2026-12-20 12:52:58,047 [    INFO] [133/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_16.avi: OK
+2026-12-20 12:52:58,118 [    INFO] [134/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_18.avi: OK
+2026-12-20 12:52:58,190 [    INFO] [135/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_21.avi: OK
+2026-12-20 12:52:58,258 [    INFO] [136/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_0.avi: OK
+2026-12-20 12:52:58,329 [    INFO] [137/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_12.avi: OK
+2026-12-20 12:52:58,400 [    INFO] [138/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_9.avi: OK
+2026-12-20 12:52:58,472 [    INFO] [139/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_24.avi: OK
+2026-12-20 12:52:58,542 [    INFO] [140/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_20.avi: OK
+2026-12-20 12:52:58,614 [    INFO] [141/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_17.avi: OK
+2026-12-20 12:52:58,685 [    INFO] [142/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_2.avi: OK
+2026-12-20 12:52:58,756 [    INFO] [143/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_3.avi: OK
+2026-12-20 12:52:58,826 [    INFO] [144/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_4.avi: OK
+2026-12-20 12:52:58,898 [    INFO] [145/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_14.avi: OK
+2026-12-20 12:52:58,968 [    INFO] [146/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_1.avi: OK
+2026-12-20 12:52:59,038 [    INFO] [147/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_25.avi: OK
+2026-12-20 12:52:59,110 [    INFO] [148/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_10.avi: OK
+2026-12-20 12:52:59,180 [    INFO] [149/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/21fa78af-2545-420b-af0e-68b0a5089f60_external_file_0.mp4: OK
+2026-12-20 12:52:59,263 [    INFO] [150/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_7.avi: OK
+2026-12-20 12:52:59,338 [    INFO] [151/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_27.avi: OK
+2026-12-20 12:52:59,411 [    INFO] [152/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_8.avi: OK
+2026-12-20 12:52:59,481 [    INFO] [153/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_5.avi: OK
+2026-12-20 12:52:59,551 [    INFO] [154/706] sub-G1B2-C1-6865-R-frogman-DISC5/sub-G1B2-C1-6865-R-frogman-DISC5_ses-G1B2-C1-6865_image+ophys/870aa58e-bb4f-4cd4-97a4-c1c9cbcf4c5f_external_file_26.avi: OK
+2026-12-20 12:52:59,627 [    INFO] [155/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_3.avi: OK
+2026-12-20 12:52:59,698 [    INFO] [156/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_28.avi: OK
+2026-12-20 12:52:59,769 [    INFO] [157/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_18.avi: OK
+2026-12-20 12:52:59,838 [    INFO] [158/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_29.avi: OK
+2026-12-20 12:52:59,909 [    INFO] [159/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_16.avi: OK
+2026-12-20 12:52:59,979 [    INFO] [160/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_22.avi: OK
+2026-12-20 12:53:00,052 [    INFO] [161/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_20.avi: OK
+2026-12-20 12:53:00,122 [    INFO] [162/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_14.avi: OK
+2026-12-20 12:53:00,192 [    INFO] [163/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_0.avi: OK
+2026-12-20 12:53:00,261 [    INFO] [164/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_15.avi: OK
+2026-12-20 12:53:00,334 [    INFO] [165/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_1.avi: OK
+2026-12-20 12:53:00,406 [    INFO] [166/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_5.avi: OK
+2026-12-20 12:53:00,476 [    INFO] [167/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_27.avi: OK
+2026-12-20 12:53:00,549 [    INFO] [168/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_13.avi: OK
+2026-12-20 12:53:00,622 [    INFO] [169/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_25.avi: OK
+2026-12-20 12:53:00,692 [    INFO] [170/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_2.avi: OK
+2026-12-20 12:53:00,765 [    INFO] [171/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/a57368b6-c40d-4cce-a83e-7e273db379f3_external_file_0.mp4: OK
+2026-12-20 12:53:00,838 [    INFO] [172/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_6.avi: OK
+2026-12-20 12:53:00,911 [    INFO] [173/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_11.avi: OK
+2026-12-20 12:53:00,984 [    INFO] [174/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_19.avi: OK
+2026-12-20 12:53:01,058 [    INFO] [175/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_23.avi: OK
+2026-12-20 12:53:01,128 [    INFO] [176/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_8.avi: OK
+2026-12-20 12:53:01,200 [    INFO] [177/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_17.avi: OK
+2026-12-20 12:53:01,273 [    INFO] [178/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_12.avi: OK
+2026-12-20 12:53:01,345 [    INFO] [179/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_26.avi: OK
+2026-12-20 12:53:01,416 [    INFO] [180/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_10.avi: OK
+2026-12-20 12:53:01,486 [    INFO] [181/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_21.avi: OK
+2026-12-20 12:53:01,559 [    INFO] [182/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_24.avi: OK
+2026-12-20 12:53:01,630 [    INFO] [183/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_9.avi: OK
+2026-12-20 12:53:01,699 [    INFO] [184/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_7.avi: OK
+2026-12-20 12:53:01,769 [    INFO] [185/706] sub-C8-J634-Disc5Unp/sub-C8-J634-Disc5Unp_ses-C8-J634-Disc5Unp_image+ophys/2262cfe9-2f7c-4e82-82e5-bb33c29c276b_external_file_4.avi: OK
+2026-12-20 12:53:01,846 [    INFO] [186/706] sub-J917-Day4-RoomB-unconditioned/sub-J917-Day4-RoomB-unconditioned_ses-J917-Day4_image+ophys/25ff6555-813e-4a26-8209-2828237085fb_external_file_0.mp4: OK
+2026-12-20 12:53:01,923 [    INFO] [187/706] sub-K047-Day4-RoomA-unconditioned/sub-K047-Day4-RoomA-unconditioned_ses-K047-Day4_image+ophys/1450f7f9-80d7-4c17-90c9-30a9dc298f56_external_file_0.mp4: OK
+2026-12-20 12:53:01,996 [    INFO] [188/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_27.avi: OK
+2026-12-20 12:53:02,070 [    INFO] [189/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_16.avi: OK
+2026-12-20 12:53:02,141 [    INFO] [190/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_19.avi: OK
+2026-12-20 12:53:02,215 [    INFO] [191/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_12.avi: OK
+2026-12-20 12:53:02,288 [    INFO] [192/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/812bce06-9df2-459f-8095-a3bd320c0848_external_file_0.mp4: OK
+2026-12-20 12:53:02,359 [    INFO] [193/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_7.avi: OK
+2026-12-20 12:53:02,429 [    INFO] [194/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_20.avi: OK
+2026-12-20 12:53:02,499 [    INFO] [195/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_1.avi: OK
+2026-12-20 12:53:02,571 [    INFO] [196/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_24.avi: OK
+2026-12-20 12:53:02,641 [    INFO] [197/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_3.avi: OK
+2026-12-20 12:53:02,710 [    INFO] [198/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_26.avi: OK
+2026-12-20 12:53:02,781 [    INFO] [199/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_9.avi: OK
+2026-12-20 12:53:02,854 [    INFO] [200/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_4.avi: OK
+2026-12-20 12:53:02,926 [    INFO] [201/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_5.avi: OK
+2026-12-20 12:53:03,002 [    INFO] [202/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_28.avi: OK
+2026-12-20 12:53:03,080 [    INFO] [203/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_6.avi: OK
+2026-12-20 12:53:03,151 [    INFO] [204/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_17.avi: OK
+2026-12-20 12:53:03,222 [    INFO] [205/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_21.avi: OK
+2026-12-20 12:53:03,292 [    INFO] [206/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_0.avi: OK
+2026-12-20 12:53:03,362 [    INFO] [207/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_13.avi: OK
+2026-12-20 12:53:03,434 [    INFO] [208/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_10.avi: OK
+2026-12-20 12:53:03,507 [    INFO] [209/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_23.avi: OK
+2026-12-20 12:53:03,586 [    INFO] [210/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_15.avi: OK
+2026-12-20 12:53:03,663 [    INFO] [211/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_25.avi: OK
+2026-12-20 12:53:03,736 [    INFO] [212/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_2.avi: OK
+2026-12-20 12:53:03,807 [    INFO] [213/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_14.avi: OK
+2026-12-20 12:53:03,880 [    INFO] [214/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_29.avi: OK
+2026-12-20 12:53:03,952 [    INFO] [215/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_22.avi: OK
+2026-12-20 12:53:04,026 [    INFO] [216/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_8.avi: OK
+2026-12-20 12:53:04,101 [    INFO] [217/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_18.avi: OK
+2026-12-20 12:53:04,166 [    INFO] [218/706] sub-C3-J670-Disc5Unp/sub-C3-J670-Disc5Unp_ses-C3-J670-Disc5Unp_image+ophys/4d4808b0-fd84-4344-a1d5-9c720fdb45c1_external_file_11.avi: OK
+2026-12-20 12:53:04,240 [    INFO] [219/706] sub-K010-Day4-RoomA-unconditioned/sub-K010-Day4-RoomA-unconditioned_ses-K010-Day4_image+ophys/4819efe7-40e8-413b-8242-bde038a40b71_external_file_0.mp4: OK
+2026-12-20 12:53:04,315 [    INFO] [220/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_29.avi: OK
+2026-12-20 12:53:04,388 [    INFO] [221/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_9.avi: OK
+2026-12-20 12:53:04,459 [    INFO] [222/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_7.avi: OK
+2026-12-20 12:53:04,529 [    INFO] [223/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_12.avi: OK
+2026-12-20 12:53:04,600 [    INFO] [224/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_20.avi: OK
+2026-12-20 12:53:04,672 [    INFO] [225/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_19.avi: OK
+2026-12-20 12:53:04,745 [    INFO] [226/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_0.avi: OK
+2026-12-20 12:53:04,818 [    INFO] [227/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_17.avi: OK
+2026-12-20 12:53:04,891 [    INFO] [228/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_1.avi: OK
+2026-12-20 12:53:04,963 [    INFO] [229/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_21.avi: OK
+2026-12-20 12:53:05,032 [    INFO] [230/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_24.avi: OK
+2026-12-20 12:53:05,104 [    INFO] [231/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_14.avi: OK
+2026-12-20 12:53:05,175 [    INFO] [232/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_13.avi: OK
+2026-12-20 12:53:05,244 [    INFO] [233/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_18.avi: OK
+2026-12-20 12:53:05,316 [    INFO] [234/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_15.avi: OK
+2026-12-20 12:53:05,387 [    INFO] [235/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_28.avi: OK
+2026-12-20 12:53:05,453 [    INFO] [236/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_23.avi: OK
+2026-12-20 12:53:05,522 [    INFO] [237/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_4.avi: OK
+2026-12-20 12:53:05,593 [    INFO] [238/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_27.avi: OK
+2026-12-20 12:53:05,663 [    INFO] [239/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_25.avi: OK
+2026-12-20 12:53:05,735 [    INFO] [240/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_10.avi: OK
+2026-12-20 12:53:05,810 [    INFO] [241/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_26.avi: OK
+2026-12-20 12:53:05,881 [    INFO] [242/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_16.avi: OK
+2026-12-20 12:53:05,950 [    INFO] [243/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_22.avi: OK
+2026-12-20 12:53:06,022 [    INFO] [244/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_11.avi: OK
+2026-12-20 12:53:06,092 [    INFO] [245/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_5.avi: OK
+2026-12-20 12:53:06,164 [    INFO] [246/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/79141352-5677-47c4-a662-ee583bf0c8b7_external_file_0.mp4: OK
+2026-12-20 12:53:06,233 [    INFO] [247/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_2.avi: OK
+2026-12-20 12:53:06,307 [    INFO] [248/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_3.avi: OK
+2026-12-20 12:53:06,379 [    INFO] [249/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_8.avi: OK
+2026-12-20 12:53:06,451 [    INFO] [250/706] sub-G3B1-C5-6933-R-chupacabra-DISC5/sub-G3B1-C5-6933-R-chupacabra-DISC5_ses-G3B1-C5-6933_image+ophys/7233947b-8f9e-4009-a295-61f4dc64d211_external_file_6.avi: OK
+2026-12-20 12:53:06,529 [    INFO] [251/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_17.avi: OK
+2026-12-20 12:53:06,602 [    INFO] [252/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_19.avi: OK
+2026-12-20 12:53:06,673 [    INFO] [253/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_18.avi: OK
+2026-12-20 12:53:06,748 [    INFO] [254/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_11.avi: OK
+2026-12-20 12:53:06,819 [    INFO] [255/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_25.avi: OK
+2026-12-20 12:53:06,890 [    INFO] [256/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_15.avi: OK
+2026-12-20 12:53:06,966 [    INFO] [257/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_0.avi: OK
+2026-12-20 12:53:07,040 [    INFO] [258/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_10.avi: OK
+2026-12-20 12:53:07,113 [    INFO] [259/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_2.avi: OK
+2026-12-20 12:53:07,188 [    INFO] [260/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_5.avi: OK
+2026-12-20 12:53:07,260 [    INFO] [261/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_14.avi: OK
+2026-12-20 12:53:07,335 [    INFO] [262/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_23.avi: OK
+2026-12-20 12:53:07,410 [    INFO] [263/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_3.avi: OK
+2026-12-20 12:53:07,486 [    INFO] [264/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_21.avi: OK
+2026-12-20 12:53:07,557 [    INFO] [265/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/b2ff4c9b-2b4b-47a8-aee0-e919adf84e34_external_file_0.mp4: OK
+2026-12-20 12:53:07,628 [    INFO] [266/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_6.avi: OK
+2026-12-20 12:53:07,702 [    INFO] [267/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_8.avi: OK
+2026-12-20 12:53:07,776 [    INFO] [268/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_4.avi: OK
+2026-12-20 12:53:07,847 [    INFO] [269/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_16.avi: OK
+2026-12-20 12:53:07,922 [    INFO] [270/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_28.avi: OK
+2026-12-20 12:53:07,995 [    INFO] [271/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_27.avi: OK
+2026-12-20 12:53:08,069 [    INFO] [272/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_9.avi: OK
+2026-12-20 12:53:08,138 [    INFO] [273/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_7.avi: OK
+2026-12-20 12:53:08,212 [    INFO] [274/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_29.avi: OK
+2026-12-20 12:53:08,285 [    INFO] [275/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_1.avi: OK
+2026-12-20 12:53:08,353 [    INFO] [276/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_20.avi: OK
+2026-12-20 12:53:08,422 [    INFO] [277/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_22.avi: OK
+2026-12-20 12:53:08,492 [    INFO] [278/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_24.avi: OK
+2026-12-20 12:53:08,558 [    INFO] [279/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_13.avi: OK
+2026-12-20 12:53:08,628 [    INFO] [280/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_12.avi: OK
+2026-12-20 12:53:08,700 [    INFO] [281/706] sub-C1-J642-Disc5/sub-C1-J642-Disc5_ses-C1-J642-Disc5_image+ophys/cbbfd85e-2509-40f2-a90a-0cb9a5dc0d5e_external_file_26.avi: OK
+2026-12-20 12:53:08,780 [    INFO] [282/706] sub-G1B3-K033-R-DISC6/sub-G1B3-K033-R-DISC6_ses-G1B3-K033_image+ophys/a1317c8b-825a-4bca-8c32-3e10249a98e7_external_file_0.mp4: OK
+2026-12-20 12:53:08,855 [    INFO] [283/706] sub-K035-Day4-RoomA-conditioned/sub-K035-Day4-RoomA-conditioned_ses-K035-Day4_image+ophys/8f79eb74-4536-43f5-b64e-86ae06c6c4d6_external_file_0.mp4: OK
+2026-12-20 12:53:08,926 [    INFO] [284/706] sub-J917-Day4-RoomA-conditioned/sub-J917-Day4-RoomA-conditioned_ses-J917-Day4_image+ophys/c4195452-be72-4c6c-94db-a76ebcb9c81c_external_file_0.mp4: OK
+2026-12-20 12:53:09,000 [    INFO] [285/706] sub-K054-Day4-RoomA-conditioned/sub-K054-Day4-RoomA-conditioned_ses-K054-Day4_image+ophys/1ae38b0e-d7ea-4ba2-8be0-bfaeeddcb13a_external_file_0.mp4: OK
+2026-12-20 12:53:09,074 [    INFO] [286/706] sub-K047-Day4-RoomB-conditioned/sub-K047-Day4-RoomB-conditioned_ses-K047-Day4_image+ophys/eb745e89-bd77-4dfc-9af2-6c4eebf2569d_external_file_0.mp4: OK
+2026-12-20 12:53:09,146 [    INFO] [287/706] sub-K008-CFCD4-A3-c-conditioned/sub-K008-CFCD4-A3-c-conditioned_ses-K008-CFCD4_image+ophys/6dc6c879-df74-4a79-8fca-8dd88eea57c3_external_file_0.mp4: OK
+2026-12-20 12:53:09,221 [    INFO] [288/706] sub-G2B2-J917-R-DISC6/sub-G2B2-J917-R-DISC6_ses-G2B2-J917_image+ophys/802fcbdb-7e28-4bdb-adc0-f4d398c361fa_external_file_0.mp4: OK
+2026-12-20 12:53:09,295 [    INFO] [289/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_30.avi: OK
+2026-12-20 12:53:09,365 [    INFO] [290/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_19.avi: OK
+2026-12-20 12:53:09,435 [    INFO] [291/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_37.avi: OK
+2026-12-20 12:53:09,505 [    INFO] [292/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_14.avi: OK
+2026-12-20 12:53:09,575 [    INFO] [293/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_22.avi: OK
+2026-12-20 12:53:09,645 [    INFO] [294/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_27.avi: OK
+2026-12-20 12:53:09,717 [    INFO] [295/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_33.avi: OK
+2026-12-20 12:53:09,789 [    INFO] [296/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_7.avi: OK
+2026-12-20 12:53:09,860 [    INFO] [297/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_38.avi: OK
+2026-12-20 12:53:09,932 [    INFO] [298/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_28.avi: OK
+2026-12-20 12:53:10,005 [    INFO] [299/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_13.avi: OK
+2026-12-20 12:53:10,074 [    INFO] [300/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_11.avi: OK
+2026-12-20 12:53:10,145 [    INFO] [301/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_10.avi: OK
+2026-12-20 12:53:10,216 [    INFO] [302/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_2.avi: OK
+2026-12-20 12:53:10,286 [    INFO] [303/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_6.avi: OK
+2026-12-20 12:53:10,357 [    INFO] [304/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_36.avi: OK
+2026-12-20 12:53:10,424 [    INFO] [305/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_9.avi: OK
+2026-12-20 12:53:10,490 [    INFO] [306/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_29.avi: OK
+2026-12-20 12:53:10,555 [    INFO] [307/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_16.avi: OK
+2026-12-20 12:53:10,621 [    INFO] [308/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_24.avi: OK
+2026-12-20 12:53:10,691 [    INFO] [309/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_0.avi: OK
+2026-12-20 12:53:10,759 [    INFO] [310/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_17.avi: OK
+2026-12-20 12:53:10,825 [    INFO] [311/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_23.avi: OK
+2026-12-20 12:53:10,893 [    INFO] [312/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_26.avi: OK
+2026-12-20 12:53:10,964 [    INFO] [313/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_12.avi: OK
+2026-12-20 12:53:11,034 [    INFO] [314/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_8.avi: OK
+2026-12-20 12:53:11,102 [    INFO] [315/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_5.avi: OK
+2026-12-20 12:53:11,173 [    INFO] [316/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_1.avi: OK
+2026-12-20 12:53:11,245 [    INFO] [317/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_32.avi: OK
+2026-12-20 12:53:11,315 [    INFO] [318/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/69bcdce6-56dd-4a96-9a95-fec6cce31c76_external_file_0.mp4: OK
+2026-12-20 12:53:11,387 [    INFO] [319/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_3.avi: OK
+2026-12-20 12:53:11,458 [    INFO] [320/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_34.avi: OK
+2026-12-20 12:53:11,530 [    INFO] [321/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_25.avi: OK
+2026-12-20 12:53:11,605 [    INFO] [322/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_35.avi: OK
+2026-12-20 12:53:11,675 [    INFO] [323/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_31.avi: OK
+2026-12-20 12:53:11,748 [    INFO] [324/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_15.avi: OK
+2026-12-20 12:53:11,818 [    INFO] [325/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_4.avi: OK
+2026-12-20 12:53:11,888 [    INFO] [326/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_18.avi: OK
+2026-12-20 12:53:11,959 [    INFO] [327/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_20.avi: OK
+2026-12-20 12:53:12,032 [    INFO] [328/706] sub-G1B3-C2-6882-R-kevin-DISC6+TONES/sub-G1B3-C2-6882-R-kevin-DISC6+TONES_ses-G1B3-C2-6882_image+ophys/2b90f2cc-0b71-43f3-9b4e-887aa3aaafab_external_file_21.avi: OK
+2026-12-20 12:53:12,106 [    INFO] [329/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_0.avi: OK
+2026-12-20 12:53:12,178 [    INFO] [330/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_22.avi: OK
+2026-12-20 12:53:12,254 [    INFO] [331/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_27.avi: OK
+2026-12-20 12:53:12,322 [    INFO] [332/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_10.avi: OK
+2026-12-20 12:53:12,391 [    INFO] [333/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_4.avi: OK
+2026-12-20 12:53:12,461 [    INFO] [334/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_18.avi: OK
+2026-12-20 12:53:12,534 [    INFO] [335/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_13.avi: OK
+2026-12-20 12:53:12,608 [    INFO] [336/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_1.avi: OK
+2026-12-20 12:53:12,680 [    INFO] [337/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_8.avi: OK
+2026-12-20 12:53:12,752 [    INFO] [338/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_26.avi: OK
+2026-12-20 12:53:12,824 [    INFO] [339/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_3.avi: OK
+2026-12-20 12:53:12,895 [    INFO] [340/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_9.avi: OK
+2026-12-20 12:53:12,967 [    INFO] [341/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_7.avi: OK
+2026-12-20 12:53:13,039 [    INFO] [342/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_29.avi: OK
+2026-12-20 12:53:13,108 [    INFO] [343/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_28.avi: OK
+2026-12-20 12:53:13,179 [    INFO] [344/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_24.avi: OK
+2026-12-20 12:53:13,252 [    INFO] [345/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_23.avi: OK
+2026-12-20 12:53:13,322 [    INFO] [346/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_19.avi: OK
+2026-12-20 12:53:13,388 [    INFO] [347/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_15.avi: OK
+2026-12-20 12:53:13,457 [    INFO] [348/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_12.avi: OK
+2026-12-20 12:53:13,526 [    INFO] [349/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_11.avi: OK
+2026-12-20 12:53:13,593 [    INFO] [350/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_21.avi: OK
+2026-12-20 12:53:13,661 [    INFO] [351/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_17.avi: OK
+2026-12-20 12:53:13,732 [    INFO] [352/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/d1be347d-5720-46a1-bba1-e1532e15bcf2_external_file_0.mp4: OK
+2026-12-20 12:53:13,804 [    INFO] [353/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_20.avi: OK
+2026-12-20 12:53:13,875 [    INFO] [354/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_16.avi: OK
+2026-12-20 12:53:13,942 [    INFO] [355/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_2.avi: OK
+2026-12-20 12:53:14,010 [    INFO] [356/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_5.avi: OK
+2026-12-20 12:53:14,078 [    INFO] [357/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_25.avi: OK
+2026-12-20 12:53:14,143 [    INFO] [358/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_6.avi: OK
+2026-12-20 12:53:14,209 [    INFO] [359/706] sub-C8-J633-Disc5Unp/sub-C8-J633-Disc5Unp_ses-C8-J633-Disc5Unp_image+ophys/bc951642-f123-49df-bcae-2a02eb6665a5_external_file_14.avi: OK
+2026-12-20 12:53:14,283 [    INFO] [360/706] sub-C3-J670-Disc7Unp/sub-C3-J670-Disc7Unp_ses-20211013T000000_image/ddf3fb31-4c3c-4fd5-8abf-c19c2b1a2ede_external_file_0.mp4: OK
+2026-12-20 12:53:14,354 [    INFO] [361/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_1.avi: OK
+2026-12-20 12:53:14,424 [    INFO] [362/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_38.avi: OK
+2026-12-20 12:53:14,493 [    INFO] [363/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_19.avi: OK
+2026-12-20 12:53:14,560 [    INFO] [364/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_2.avi: OK
+2026-12-20 12:53:14,628 [    INFO] [365/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_37.avi: OK
+2026-12-20 12:53:14,697 [    INFO] [366/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_31.avi: OK
+2026-12-20 12:53:14,767 [    INFO] [367/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_6.avi: OK
+2026-12-20 12:53:14,838 [    INFO] [368/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_11.avi: OK
+2026-12-20 12:53:14,904 [    INFO] [369/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_33.avi: OK
+2026-12-20 12:53:14,971 [    INFO] [370/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_35.avi: OK
+2026-12-20 12:53:15,037 [    INFO] [371/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_8.avi: OK
+2026-12-20 12:53:15,103 [    INFO] [372/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_36.avi: OK
+2026-12-20 12:53:15,169 [    INFO] [373/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_0.avi: OK
+2026-12-20 12:53:15,239 [    INFO] [374/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_10.avi: OK
+2026-12-20 12:53:15,311 [    INFO] [375/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_15.avi: OK
+2026-12-20 12:53:15,381 [    INFO] [376/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_17.avi: OK
+2026-12-20 12:53:15,447 [    INFO] [377/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_26.avi: OK
+2026-12-20 12:53:15,515 [    INFO] [378/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_7.avi: OK
+2026-12-20 12:53:15,586 [    INFO] [379/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_28.avi: OK
+2026-12-20 12:53:15,655 [    INFO] [380/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/51d8c0bd-7a94-46a1-875b-4dff37af071d_external_file_0.mp4: OK
+2026-12-20 12:53:15,720 [    INFO] [381/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_22.avi: OK
+2026-12-20 12:53:15,789 [    INFO] [382/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_29.avi: OK
+2026-12-20 12:53:15,857 [    INFO] [383/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_3.avi: OK
+2026-12-20 12:53:15,924 [    INFO] [384/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_34.avi: OK
+2026-12-20 12:53:15,994 [    INFO] [385/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_5.avi: OK
+2026-12-20 12:53:16,060 [    INFO] [386/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_27.avi: OK
+2026-12-20 12:53:16,128 [    INFO] [387/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_14.avi: OK
+2026-12-20 12:53:16,196 [    INFO] [388/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_16.avi: OK
+2026-12-20 12:53:16,264 [    INFO] [389/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_32.avi: OK
+2026-12-20 12:53:16,333 [    INFO] [390/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_9.avi: OK
+2026-12-20 12:53:16,400 [    INFO] [391/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_24.avi: OK
+2026-12-20 12:53:16,471 [    INFO] [392/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_4.avi: OK
+2026-12-20 12:53:16,539 [    INFO] [393/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_12.avi: OK
+2026-12-20 12:53:16,607 [    INFO] [394/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_21.avi: OK
+2026-12-20 12:53:16,678 [    INFO] [395/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_18.avi: OK
+2026-12-20 12:53:16,746 [    INFO] [396/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_23.avi: OK
+2026-12-20 12:53:16,816 [    INFO] [397/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_20.avi: OK
+2026-12-20 12:53:16,884 [    INFO] [398/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_30.avi: OK
+2026-12-20 12:53:16,954 [    INFO] [399/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_25.avi: OK
+2026-12-20 12:53:17,024 [    INFO] [400/706] sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES/sub-G2B3-C4-6885-R-cyclops-DISC6UNP+TONES_ses-G2B3-C4-6885_image+ophys/e65ce582-2aa2-4fda-854b-e8471792682d_external_file_13.avi: OK
+2026-12-20 12:53:17,094 [    INFO] [401/706] sub-7008-20190718-ikariDiscD4/sub-7008-20190718-ikariDiscD4_ses-7008-2019-07-18-16-31-46-ikariDiscD4_ecephys+image/e035c1d7-f8ee-426e-bbf3-ecc87bdd4008_external_file_0.mp4: OK
+2026-12-20 12:53:17,161 [    INFO] [402/706] sub-7008-20190718-ikariDiscD4/sub-7008-20190718-ikariDiscD4_ses-7008-2019-07-18-16-31-46-ikariDiscD4_ecephys+image/394ebc82-1886-48a2-ad0a-f1cf6e599938_external_file_0.mp4: OK
+2026-12-20 12:53:17,232 [    INFO] [403/706] sub-J895-Day4-RoomA-conditioned/sub-J895-Day4-RoomA-conditioned_ses-J895-Day4_image+ophys/370499eb-3c95-496b-a245-cd8675200dea_external_file_0.mp4: OK
+2026-12-20 12:53:17,303 [    INFO] [404/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_35.avi: OK
+2026-12-20 12:53:17,373 [    INFO] [405/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_9.avi: OK
+2026-12-20 12:53:17,438 [    INFO] [406/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_13.avi: OK
+2026-12-20 12:53:17,506 [    INFO] [407/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_28.avi: OK
+2026-12-20 12:53:17,575 [    INFO] [408/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_30.avi: OK
+2026-12-20 12:53:17,643 [    INFO] [409/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_34.avi: OK
+2026-12-20 12:53:17,711 [    INFO] [410/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_2.avi: OK
+2026-12-20 12:53:17,778 [    INFO] [411/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_25.avi: OK
+2026-12-20 12:53:17,845 [    INFO] [412/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_32.avi: OK
+2026-12-20 12:53:17,913 [    INFO] [413/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_1.avi: OK
+2026-12-20 12:53:17,981 [    INFO] [414/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_27.avi: OK
+2026-12-20 12:53:18,051 [    INFO] [415/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_20.avi: OK
+2026-12-20 12:53:18,119 [    INFO] [416/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_8.avi: OK
+2026-12-20 12:53:18,187 [    INFO] [417/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_16.avi: OK
+2026-12-20 12:53:18,255 [    INFO] [418/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_36.avi: OK
+2026-12-20 12:53:18,325 [    INFO] [419/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_6.avi: OK
+2026-12-20 12:53:18,390 [    INFO] [420/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_24.avi: OK
+2026-12-20 12:53:18,458 [    INFO] [421/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_33.avi: OK
+2026-12-20 12:53:18,527 [    INFO] [422/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_23.avi: OK
+2026-12-20 12:53:18,598 [    INFO] [423/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_22.avi: OK
+2026-12-20 12:53:18,666 [    INFO] [424/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_11.avi: OK
+2026-12-20 12:53:18,734 [    INFO] [425/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_7.avi: OK
+2026-12-20 12:53:18,802 [    INFO] [426/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_12.avi: OK
+2026-12-20 12:53:18,872 [    INFO] [427/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_18.avi: OK
+2026-12-20 12:53:18,940 [    INFO] [428/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_4.avi: OK
+2026-12-20 12:53:19,006 [    INFO] [429/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_37.avi: OK
+2026-12-20 12:53:19,071 [    INFO] [430/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_0.avi: OK
+2026-12-20 12:53:19,136 [    INFO] [431/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_3.avi: OK
+2026-12-20 12:53:19,202 [    INFO] [432/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_26.avi: OK
+2026-12-20 12:53:19,280 [    INFO] [433/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_38.avi: OK
+2026-12-20 12:53:19,351 [    INFO] [434/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_21.avi: OK
+2026-12-20 12:53:19,420 [    INFO] [435/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_31.avi: OK
+2026-12-20 12:53:19,488 [    INFO] [436/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_10.avi: OK
+2026-12-20 12:53:19,556 [    INFO] [437/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_17.avi: OK
+2026-12-20 12:53:19,624 [    INFO] [438/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_29.avi: OK
+2026-12-20 12:53:19,691 [    INFO] [439/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_14.avi: OK
+2026-12-20 12:53:19,758 [    INFO] [440/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_15.avi: OK
+2026-12-20 12:53:19,827 [    INFO] [441/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_19.avi: OK
+2026-12-20 12:53:19,896 [    INFO] [442/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/af461370-ffe4-43fc-93b3-342776892812_external_file_5.avi: OK
+2026-12-20 12:53:19,964 [    INFO] [443/706] sub-G3B4-C7-6915-R-mothman-DISC6+TONES/sub-G3B4-C7-6915-R-mothman-DISC6+TONES_ses-G3B4-C7-6915_image+ophys/d847d89a-797a-4d6e-85ce-21a9aab5f18b_external_file_0.mp4: OK
+2026-12-20 12:53:20,036 [    INFO] [444/706] sub-K035-Day4-RoomB-unconditioned/sub-K035-Day4-RoomB-unconditioned_ses-K035-Day4_image+ophys/359fdbc6-1001-4353-b1c3-64bfff4b32ef_external_file_0.mp4: OK
+2026-12-20 12:53:20,106 [    INFO] [445/706] sub-3024-20180810-ishmaelDiscD4/sub-3024-20180810-ishmaelDiscD4_ses-3024-2018-08-10-13-45-52-ishmaelDiscD4_ecephys+image/93dafa57-5c29-4f97-96af-b1e1fb36c5bf_external_file_0.mp4: OK
+2026-12-20 12:53:20,173 [    INFO] [446/706] sub-3024-20180810-ishmaelDiscD4/sub-3024-20180810-ishmaelDiscD4_ses-3024-2018-08-10-13-45-52-ishmaelDiscD4_ecephys+image/fe1a6902-1062-4515-b5b8-5da3902468b7_external_file_0.mp4: OK
+2026-12-20 12:53:20,245 [    INFO] [447/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_36.avi: OK
+2026-12-20 12:53:20,313 [    INFO] [448/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_10.avi: OK
+2026-12-20 12:53:20,386 [    INFO] [449/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_3.avi: OK
+2026-12-20 12:53:20,455 [    INFO] [450/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_14.avi: OK
+2026-12-20 12:53:20,522 [    INFO] [451/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_20.avi: OK
+2026-12-20 12:53:20,591 [    INFO] [452/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_38.avi: OK
+2026-12-20 12:53:20,662 [    INFO] [453/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_21.avi: OK
+2026-12-20 12:53:20,731 [    INFO] [454/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_5.avi: OK
+2026-12-20 12:53:20,800 [    INFO] [455/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_6.avi: OK
+2026-12-20 12:53:20,872 [    INFO] [456/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_30.avi: OK
+2026-12-20 12:53:20,942 [    INFO] [457/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_8.avi: OK
+2026-12-20 12:53:21,010 [    INFO] [458/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_23.avi: OK
+2026-12-20 12:53:21,078 [    INFO] [459/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_2.avi: OK
+2026-12-20 12:53:21,147 [    INFO] [460/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_17.avi: OK
+2026-12-20 12:53:21,218 [    INFO] [461/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_22.avi: OK
+2026-12-20 12:53:21,288 [    INFO] [462/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_34.avi: OK
+2026-12-20 12:53:21,357 [    INFO] [463/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_37.avi: OK
+2026-12-20 12:53:21,426 [    INFO] [464/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_32.avi: OK
+2026-12-20 12:53:21,494 [    INFO] [465/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_28.avi: OK
+2026-12-20 12:53:21,564 [    INFO] [466/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_31.avi: OK
+2026-12-20 12:53:21,633 [    INFO] [467/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/2772d613-5af5-4e14-a62f-edd56edd971d_external_file_0.mp4: OK
+2026-12-20 12:53:21,704 [    INFO] [468/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_16.avi: OK
+2026-12-20 12:53:21,772 [    INFO] [469/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_35.avi: OK
+2026-12-20 12:53:21,843 [    INFO] [470/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_15.avi: OK
+2026-12-20 12:53:21,914 [    INFO] [471/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_24.avi: OK
+2026-12-20 12:53:21,983 [    INFO] [472/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_26.avi: OK
+2026-12-20 12:53:22,050 [    INFO] [473/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_19.avi: OK
+2026-12-20 12:53:22,120 [    INFO] [474/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_18.avi: OK
+2026-12-20 12:53:22,191 [    INFO] [475/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_1.avi: OK
+2026-12-20 12:53:22,262 [    INFO] [476/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_11.avi: OK
+2026-12-20 12:53:22,331 [    INFO] [477/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_4.avi: OK
+2026-12-20 12:53:22,405 [    INFO] [478/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_0.avi: OK
+2026-12-20 12:53:22,476 [    INFO] [479/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_13.avi: OK
+2026-12-20 12:53:22,548 [    INFO] [480/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_27.avi: OK
+2026-12-20 12:53:22,617 [    INFO] [481/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_25.avi: OK
+2026-12-20 12:53:22,688 [    INFO] [482/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_7.avi: OK
+2026-12-20 12:53:22,755 [    INFO] [483/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_29.avi: OK
+2026-12-20 12:53:22,822 [    INFO] [484/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_12.avi: OK
+2026-12-20 12:53:22,891 [    INFO] [485/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_9.avi: OK
+2026-12-20 12:53:22,958 [    INFO] [486/706] sub-G1B1-C1-6868-L-quetzal-DISC6+TONES/sub-G1B1-C1-6868-L-quetzal-DISC6+TONES_ses-G1B1-C1-6868_image+ophys/ce03bf66-4330-4f7f-9712-c35f68c1496d_external_file_33.avi: OK
+2026-12-20 12:53:23,031 [    INFO] [487/706] sub-G1B1-J895-R-DISC4/sub-G1B1-J895-R-DISC4_ses-G1B1-J895_image+ophys/3a0a756a-2fef-4c39-aaad-4e250ac90a21_external_file_0.mp4: OK
+2026-12-20 12:53:23,101 [    INFO] [488/706] sub-K054-Day4-RoomB-unconditioned/sub-K054-Day4-RoomB-unconditioned_ses-K054-Day4_image+ophys/bb1c49de-7ff9-4945-9ea8-b3364170afdf_external_file_0.mp4: OK
+2026-12-20 12:53:23,170 [    INFO] [489/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_27.avi: OK
+2026-12-20 12:53:23,240 [    INFO] [490/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_8.avi: OK
+2026-12-20 12:53:23,310 [    INFO] [491/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_9.avi: OK
+2026-12-20 12:53:23,382 [    INFO] [492/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_14.avi: OK
+2026-12-20 12:53:23,451 [    INFO] [493/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_10.avi: OK
+2026-12-20 12:53:23,523 [    INFO] [494/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_19.avi: OK
+2026-12-20 12:53:23,594 [    INFO] [495/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_6.avi: OK
+2026-12-20 12:53:23,664 [    INFO] [496/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_20.avi: OK
+2026-12-20 12:53:23,732 [    INFO] [497/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_24.avi: OK
+2026-12-20 12:53:23,802 [    INFO] [498/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_13.avi: OK
+2026-12-20 12:53:23,874 [    INFO] [499/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_22.avi: OK
+2026-12-20 12:53:23,949 [    INFO] [500/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_18.avi: OK
+2026-12-20 12:53:24,020 [    INFO] [501/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_15.avi: OK
+2026-12-20 12:53:24,090 [    INFO] [502/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_3.avi: OK
+2026-12-20 12:53:24,162 [    INFO] [503/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_21.avi: OK
+2026-12-20 12:53:24,232 [    INFO] [504/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_16.avi: OK
+2026-12-20 12:53:24,304 [    INFO] [505/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_7.avi: OK
+2026-12-20 12:53:24,374 [    INFO] [506/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_26.avi: OK
+2026-12-20 12:53:24,445 [    INFO] [507/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_2.avi: OK
+2026-12-20 12:53:24,517 [    INFO] [508/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_23.avi: OK
+2026-12-20 12:53:24,589 [    INFO] [509/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_12.avi: OK
+2026-12-20 12:53:24,657 [    INFO] [510/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_4.avi: OK
+2026-12-20 12:53:24,730 [    INFO] [511/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_1.avi: OK
+2026-12-20 12:53:24,797 [    INFO] [512/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_29.avi: OK
+2026-12-20 12:53:24,865 [    INFO] [513/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/75fe1169-2220-42ee-bf51-0616892a4f74_external_file_0.mp4: OK
+2026-12-20 12:53:24,935 [    INFO] [514/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_28.avi: OK
+2026-12-20 12:53:25,004 [    INFO] [515/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_17.avi: OK
+2026-12-20 12:53:25,072 [    INFO] [516/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_5.avi: OK
+2026-12-20 12:53:25,142 [    INFO] [517/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_25.avi: OK
+2026-12-20 12:53:25,211 [    INFO] [518/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_11.avi: OK
+2026-12-20 12:53:25,281 [    INFO] [519/706] sub-G1B4-C3-6921-R-nessie-DISC6+TONES/sub-G1B4-C3-6921-R-nessie-DISC6+TONES_ses-G1B4-C3-6921_image+ophys/94c4047e-1844-47c1-a5aa-d38184fbb654_external_file_0.avi: OK
+2026-12-20 12:53:25,353 [    INFO] [520/706] sub-J908-Day4-RoomB-conditioned/sub-J908-Day4-RoomB-conditioned_ses-J908-Day4_image+ophys/32e23f82-da3d-464e-8352-dc95e9c7a636_external_file_0.mp4: OK
+2026-12-20 12:53:25,423 [    INFO] [521/706] sub-K010-Day4-RoomB-conditioned/sub-K010-Day4-RoomB-conditioned_ses-K010-Day4_image+ophys/8721469d-beca-43c2-9568-d3b5d1139a4f_external_file_0.mp4: OK
+2026-12-20 12:53:25,494 [    INFO] [522/706] sub-7001-20190718-ichimokuDiscD4/sub-7001-20190718-ichimokuDiscD4_ses-7001-2019-07-18-09-12-26-ichimokuDiscD4_ecephys+image/9594e93a-2bd6-4611-82fb-fcbc6c0187e3_external_file_0.mp4: OK
+2026-12-20 12:53:25,562 [    INFO] [523/706] sub-7001-20190718-ichimokuDiscD4/sub-7001-20190718-ichimokuDiscD4_ses-7001-2019-07-18-09-12-26-ichimokuDiscD4_ecephys+image/2cedc58b-2909-479f-a51a-7d6adb89b458_external_file_0.mp4: OK
+2026-12-20 12:53:25,633 [    INFO] [524/706] sub-3026-20181129-dengDiscD3/sub-3026-20181129-dengDiscD3_ses-3026-2018-11-29-10-35-46-dengDiscD3_ecephys+image/848fbc6c-742d-40a7-9fcd-a7cdc6a21ae3_external_file_0.mp4: OK
+2026-12-20 12:53:25,701 [    INFO] [525/706] sub-3026-20181129-dengDiscD3/sub-3026-20181129-dengDiscD3_ses-3026-2018-11-29-10-35-46-dengDiscD3_ecephys+image/eaee2746-2213-4e65-85e7-003e1d4682e8_external_file_0.mp4: OK
+2026-12-20 12:53:25,775 [    INFO] [526/706] sub-G4B1-K010-R-DISC4/sub-G4B1-K010-R-DISC4_ses-G4B1-K010_image+ophys/87f1680d-5091-45a3-ae5b-3ebd68322132_external_file_0.mp4: OK
+2026-12-20 12:53:25,847 [    INFO] [527/706] sub-6197-20190718-daijobuDiscD4/sub-6197-20190718-daijobuDiscD4_ses-6197-2019-07-18-16-31-26-daijobuDiscD4_ecephys+image/d7d6830e-20cc-4dfa-86d2-fa6d870bff68_external_file_0.mp4: OK
+2026-12-20 12:53:25,916 [    INFO] [528/706] sub-6197-20190718-daijobuDiscD4/sub-6197-20190718-daijobuDiscD4_ses-6197-2019-07-18-16-31-26-daijobuDiscD4_ecephys+image/8189cf20-ffd1-4ba3-b89e-2479c6243002_external_file_0.mp4: OK
+2026-12-20 12:53:25,988 [    INFO] [529/706] sub-6197-20190718-daijobuDiscD4/sub-6197-20190718-daijobuDiscD4_ecephys+image/8189cf20-ffd1-4ba3-b89e-2479c6243002_external_file_0.mp4: OK
+2026-12-20 12:53:26,060 [    INFO] [530/706] sub-3029-20181128-iouxioDiscD2/sub-3029-20181128-iouxioDiscD2_ses-3029-2018-11-28-09-30-15-iouxioDiscD2_ecephys+image/243f8169-89c9-418f-8665-a531b37c5a42_external_file_0.mp4: OK
+2026-12-20 12:53:26,129 [    INFO] [531/706] sub-3029-20181128-iouxioDiscD2/sub-3029-20181128-iouxioDiscD2_ses-3029-2018-11-28-09-30-15-iouxioDiscD2_ecephys+image/dd187ab0-222d-4394-9c02-a9f51897cd35_external_file_0.mp4: OK
+2026-12-20 12:53:26,201 [    INFO] [532/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_27.avi: OK
+2026-12-20 12:53:26,272 [    INFO] [533/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_6.avi: OK
+2026-12-20 12:53:26,344 [    INFO] [534/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_17.avi: OK
+2026-12-20 12:53:26,413 [    INFO] [535/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_35.avi: OK
+2026-12-20 12:53:26,488 [    INFO] [536/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_19.avi: OK
+2026-12-20 12:53:26,556 [    INFO] [537/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_22.avi: OK
+2026-12-20 12:53:26,627 [    INFO] [538/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_15.avi: OK
+2026-12-20 12:53:26,698 [    INFO] [539/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_0.avi: OK
+2026-12-20 12:53:26,769 [    INFO] [540/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_9.avi: OK
+2026-12-20 12:53:26,839 [    INFO] [541/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_2.avi: OK
+2026-12-20 12:53:26,910 [    INFO] [542/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_4.avi: OK
+2026-12-20 12:53:26,983 [    INFO] [543/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_28.avi: OK
+2026-12-20 12:53:27,053 [    INFO] [544/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_21.avi: OK
+2026-12-20 12:53:27,125 [    INFO] [545/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_12.avi: OK
+2026-12-20 12:53:27,197 [    INFO] [546/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_13.avi: OK
+2026-12-20 12:53:27,268 [    INFO] [547/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_8.avi: OK
+2026-12-20 12:53:27,344 [    INFO] [548/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_1.avi: OK
+2026-12-20 12:53:27,413 [    INFO] [549/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_34.avi: OK
+2026-12-20 12:53:27,484 [    INFO] [550/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_26.avi: OK
+2026-12-20 12:53:27,559 [    INFO] [551/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/ff5a1ac9-cef5-4a03-88fd-beeffc681a53_external_file_0.mp4: OK
+2026-12-20 12:53:27,629 [    INFO] [552/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_25.avi: OK
+2026-12-20 12:53:27,698 [    INFO] [553/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_29.avi: OK
+2026-12-20 12:53:27,768 [    INFO] [554/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_16.avi: OK
+2026-12-20 12:53:27,839 [    INFO] [555/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_3.avi: OK
+2026-12-20 12:53:27,909 [    INFO] [556/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_10.avi: OK
+2026-12-20 12:53:27,979 [    INFO] [557/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_20.avi: OK
+2026-12-20 12:53:28,049 [    INFO] [558/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_33.avi: OK
+2026-12-20 12:53:28,119 [    INFO] [559/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_14.avi: OK
+2026-12-20 12:53:28,190 [    INFO] [560/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_5.avi: OK
+2026-12-20 12:53:28,261 [    INFO] [561/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_31.avi: OK
+2026-12-20 12:53:28,331 [    INFO] [562/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_23.avi: OK
+2026-12-20 12:53:28,401 [    INFO] [563/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_11.avi: OK
+2026-12-20 12:53:28,469 [    INFO] [564/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_24.avi: OK
+2026-12-20 12:53:28,543 [    INFO] [565/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_7.avi: OK
+2026-12-20 12:53:28,610 [    INFO] [566/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_30.avi: OK
+2026-12-20 12:53:28,677 [    INFO] [567/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_18.avi: OK
+2026-12-20 12:53:28,746 [    INFO] [568/706] sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES/sub-G4B4-C9-6891-R-mooneye-DISC7UNP+TONES_ses-G4B4-C9-6891_image+ophys/e8b91f54-a858-4f4d-b630-ee98e71c575e_external_file_32.avi: OK
+2026-12-20 12:53:28,816 [    INFO] [569/706] sub-J907-Day4-RoomB-conditioned/sub-J907-Day4-RoomB-conditioned_ses-J907-Day4_image+ophys/b2bc5b73-d545-49ab-a4e6-68dad6dcfbc3_external_file_0.mp4: OK
+2026-12-20 12:53:28,889 [    INFO] [570/706] sub-K008-Disc4/sub-K008-Disc4_ses-K008-Disc4_image+ophys/a5c02242-c496-4e64-aa80-5075c24543fe_external_file_0.mp4: OK
+2026-12-20 12:53:28,961 [    INFO] [571/706] sub-3012-20180810-innerpeaceDiscD4/sub-3012-20180810-innerpeaceDiscD4_ses-3012-2018-08-10-10-14-20-innerpeaceDiscD4_ecephys+image/7609c256-40e5-4c13-ac69-63fd61a5ca3b_external_file_0.mp4: OK
+2026-12-20 12:53:29,026 [    INFO] [572/706] sub-3012-20180810-innerpeaceDiscD4/sub-3012-20180810-innerpeaceDiscD4_ses-3012-2018-08-10-10-14-20-innerpeaceDiscD4_ecephys+image/2ed6ff66-3f29-4af4-8759-4a4ce0f98aff_external_file_0.mp4: OK
+2026-12-20 12:53:29,094 [    INFO] [573/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_28.avi: OK
+2026-12-20 12:53:29,160 [    INFO] [574/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_12.avi: OK
+2026-12-20 12:53:29,226 [    INFO] [575/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_10.avi: OK
+2026-12-20 12:53:29,296 [    INFO] [576/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_15.avi: OK
+2026-12-20 12:53:29,365 [    INFO] [577/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_9.avi: OK
+2026-12-20 12:53:29,435 [    INFO] [578/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_16.avi: OK
+2026-12-20 12:53:29,505 [    INFO] [579/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_17.avi: OK
+2026-12-20 12:53:29,575 [    INFO] [580/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_19.avi: OK
+2026-12-20 12:53:29,644 [    INFO] [581/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_6.avi: OK
+2026-12-20 12:53:29,712 [    INFO] [582/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/4a79e648-84ec-4eda-9b69-33da63c1fd98_external_file_0.mp4: OK
+2026-12-20 12:53:29,778 [    INFO] [583/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_14.avi: OK
+2026-12-20 12:53:29,846 [    INFO] [584/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_24.avi: OK
+2026-12-20 12:53:29,913 [    INFO] [585/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_13.avi: OK
+2026-12-20 12:53:29,979 [    INFO] [586/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_21.avi: OK
+2026-12-20 12:53:30,048 [    INFO] [587/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_1.avi: OK
+2026-12-20 12:53:30,119 [    INFO] [588/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_8.avi: OK
+2026-12-20 12:53:30,187 [    INFO] [589/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_7.avi: OK
+2026-12-20 12:53:30,256 [    INFO] [590/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_26.avi: OK
+2026-12-20 12:53:30,326 [    INFO] [591/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_0.avi: OK
+2026-12-20 12:53:30,394 [    INFO] [592/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_4.avi: OK
+2026-12-20 12:53:30,459 [    INFO] [593/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_2.avi: OK
+2026-12-20 12:53:30,527 [    INFO] [594/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_29.avi: OK
+2026-12-20 12:53:30,595 [    INFO] [595/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_27.avi: OK
+2026-12-20 12:53:30,665 [    INFO] [596/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_18.avi: OK
+2026-12-20 12:53:30,735 [    INFO] [597/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_23.avi: OK
+2026-12-20 12:53:30,802 [    INFO] [598/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_5.avi: OK
+2026-12-20 12:53:30,870 [    INFO] [599/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_3.avi: OK
+2026-12-20 12:53:30,939 [    INFO] [600/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_11.avi: OK
+2026-12-20 12:53:31,010 [    INFO] [601/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_22.avi: OK
+2026-12-20 12:53:31,078 [    INFO] [602/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_25.avi: OK
+2026-12-20 12:53:31,146 [    INFO] [603/706] sub-C6-J650-Disc5/sub-C6-J650-Disc5_ses-C6-J650-Disc5_image+ophys/534988da-933d-4774-9a07-668de1ee0c43_external_file_20.avi: OK
+2026-12-20 12:53:31,219 [    INFO] [604/706] sub-3014-20180626-illidanDiscD4/sub-3014-20180626-illidanDiscD4_ses-3014-2018-06-26-14-21-37-illidanDiscD4_ecephys+image/a1627bc1-d31c-49eb-a820-520557f8e459_external_file_0.mp4: OK
+2026-12-20 12:53:31,287 [    INFO] [605/706] sub-3014-20180626-illidanDiscD4/sub-3014-20180626-illidanDiscD4_ses-3014-2018-06-26-14-21-37-illidanDiscD4_ecephys+image/f427b569-75c8-4c78-b7bd-2ab043be18a7_external_file_0.mp4: OK
+2026-12-20 12:53:31,360 [    INFO] [606/706] sub-G2B3-K036-L-DISC4/sub-G2B3-K036-L-DISC4_ses-G2B3-K036_image+ophys/33b2f92a-ade0-484a-a87b-635bd3b7d501_external_file_0.mp4: OK
+2026-12-20 12:53:31,431 [    INFO] [607/706] sub-G2B1-J915-R-DISC4/sub-G2B1-J915-R-DISC4_ses-G2B1-J915_image+ophys/e2bfec73-ca54-41e7-800b-db23186921a7_external_file_0.mp4: OK
+2026-12-20 12:53:31,503 [    INFO] [608/706] sub-7049-20190914-ivyDiscD4/sub-7049-20190914-ivyDiscD4_ses-7049-2019-09-14-12-12-10-ivyDISCD4_ecephys+image/79740e91-28d7-42d8-a0b9-abd4d0c79f9e_external_file_0.mp4: OK
+2026-12-20 12:53:31,572 [    INFO] [609/706] sub-7049-20190914-ivyDiscD4/sub-7049-20190914-ivyDiscD4_ses-7049-2019-09-14-12-12-10-ivyDISCD4_ecephys+image/47ec22c7-92d5-4918-b825-b3ac71e91396_external_file_0.mp4: OK
+2026-12-20 12:53:31,643 [    INFO] [610/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_24.avi: OK
+2026-12-20 12:53:31,714 [    INFO] [611/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_3.avi: OK
+2026-12-20 12:53:31,781 [    INFO] [612/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_38.avi: OK
+2026-12-20 12:53:31,850 [    INFO] [613/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_12.avi: OK
+2026-12-20 12:53:31,918 [    INFO] [614/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_35.avi: OK
+2026-12-20 12:53:31,985 [    INFO] [615/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_21.avi: OK
+2026-12-20 12:53:32,057 [    INFO] [616/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_15.avi: OK
+2026-12-20 12:53:32,128 [    INFO] [617/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_16.avi: OK
+2026-12-20 12:53:32,195 [    INFO] [618/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_9.avi: OK
+2026-12-20 12:53:32,264 [    INFO] [619/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_26.avi: OK
+2026-12-20 12:53:32,335 [    INFO] [620/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_39.avi: OK
+2026-12-20 12:53:32,402 [    INFO] [621/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_5.avi: OK
+2026-12-20 12:53:32,470 [    INFO] [622/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_34.avi: OK
+2026-12-20 12:53:32,538 [    INFO] [623/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_8.avi: OK
+2026-12-20 12:53:32,614 [    INFO] [624/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_25.avi: OK
+2026-12-20 12:53:32,681 [    INFO] [625/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_31.avi: OK
+2026-12-20 12:53:32,750 [    INFO] [626/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_20.avi: OK
+2026-12-20 12:53:32,819 [    INFO] [627/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_2.avi: OK
+2026-12-20 12:53:32,889 [    INFO] [628/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_29.avi: OK
+2026-12-20 12:53:32,958 [    INFO] [629/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_13.avi: OK
+2026-12-20 12:53:33,029 [    INFO] [630/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_4.avi: OK
+2026-12-20 12:53:33,098 [    INFO] [631/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_19.avi: OK
+2026-12-20 12:53:33,165 [    INFO] [632/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_1.avi: OK
+2026-12-20 12:53:33,234 [    INFO] [633/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_11.avi: OK
+2026-12-20 12:53:33,302 [    INFO] [634/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_28.avi: OK
+2026-12-20 12:53:33,372 [    INFO] [635/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_7.avi: OK
+2026-12-20 12:53:33,443 [    INFO] [636/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_36.avi: OK
+2026-12-20 12:53:33,514 [    INFO] [637/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_14.avi: OK
+2026-12-20 12:53:33,587 [    INFO] [638/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_23.avi: OK
+2026-12-20 12:53:33,660 [    INFO] [639/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_33.avi: OK
+2026-12-20 12:53:33,727 [    INFO] [640/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_0.avi: OK
+2026-12-20 12:53:33,798 [    INFO] [641/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_10.avi: OK
+2026-12-20 12:53:33,865 [    INFO] [642/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_27.avi: OK
+2026-12-20 12:53:33,935 [    INFO] [643/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_30.avi: OK
+2026-12-20 12:53:34,005 [    INFO] [644/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_37.avi: OK
+2026-12-20 12:53:34,073 [    INFO] [645/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_32.avi: OK
+2026-12-20 12:53:34,141 [    INFO] [646/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_6.avi: OK
+2026-12-20 12:53:34,209 [    INFO] [647/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/5ee2846f-ff4d-4854-89df-cc09b5aab8f5_external_file_0.mp4: OK
+2026-12-20 12:53:34,279 [    INFO] [648/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_22.avi: OK
+2026-12-20 12:53:34,346 [    INFO] [649/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_18.avi: OK
+2026-12-20 12:53:34,412 [    INFO] [650/706] sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES/sub-G4B2-C8-6860-L-carl-DISC6UNP+TONES_ses-G4B2-C8-6860_image+ophys/0b255d65-4cf2-4a49-8a62-0b19dc426a33_external_file_17.avi: OK
+2026-12-20 12:53:34,482 [    INFO] [651/706] sub-G2B4-K054-R-DISC5/sub-G2B4-K054-R-DISC5_ses-G2B4-K054_image+ophys/50f3870f-8633-462a-a29d-e1678ebe90a8_external_file_0.mp4: OK
+2026-12-20 12:53:34,554 [    INFO] [652/706] sub-J933-Disc4/sub-J933-Disc4_ses-J933-Disc4_image+ophys/053069e9-a8c1-4450-8e64-1c0fd7a04bda_external_file_0.mp4: OK
+2026-12-20 12:53:34,625 [    INFO] [653/706] sub-J933-Disc4/sub-J933-Disc4_image+ophys/87cc42f0-4fef-4452-adcd-2c7bacae114d_external_file_0.mp4: OK
+2026-12-20 12:53:34,697 [    INFO] [654/706] sub-J904-Day4-RoomA-conditioned/sub-J904-Day4-RoomA-conditioned_ses-J904-Day4_image+ophys/e3af4e81-1b04-4829-84e3-43d96b710596_external_file_0.mp4: OK
+2026-12-20 12:53:34,768 [    INFO] [655/706] sub-6253-20190913-daisyDISCD3/sub-6253-20190913-daisyDISCD3_ses-6253-2019-09-13-15-57-32-daisyDISCD3_ecephys+image/1bfc8c6f-9a83-4874-8468-bfd5b52d0cfd_external_file_0.mp4: OK
+2026-12-20 12:53:34,838 [    INFO] [656/706] sub-6253-20190913-daisyDISCD3/sub-6253-20190913-daisyDISCD3_ses-6253-2019-09-13-15-57-32-daisyDISCD3_ecephys+image/2b8e9037-9bf9-427a-9944-356690b669ef_external_file_0.mp4: OK
+2026-12-20 12:53:34,910 [    INFO] [657/706] sub-G3B4-J907-R-DISC4/sub-G3B4-J907-R-DISC4_ses-G3B4-J907_image+ophys/62f5928f-a514-4641-88ae-bbf24edd0b8a_external_file_0.mp4: OK
+2026-12-20 12:53:34,980 [    INFO] [658/706] sub-6429-20191016-durianDiscD5/sub-6429-20191016-durianDiscD5_ses-6429-2019-10-16-17-03-07-durianDiscD5_ecephys+image/564b548c-f6b0-494a-8dc8-eeeebae5b934_external_file_0.mp4: OK
+2026-12-20 12:53:35,046 [    INFO] [659/706] sub-6429-20191016-durianDiscD5/sub-6429-20191016-durianDiscD5_ses-6429-2019-10-16-17-03-07-durianDiscD5_ecephys+image/9dbf2cd6-3216-4d79-812f-75bc06043936_external_file_0.mp4: OK
+2026-12-20 12:53:35,116 [    INFO] [660/706] sub-G4B2-J919-L-DISC6/sub-G4B2-J919-L-DISC6_ses-G4B2-J919_image+ophys/d277d883-8a40-45a3-a088-110a6d80c020_external_file_0.mp4: OK
+2026-12-20 12:53:35,184 [    INFO] [661/706] sub-J932-Disc6/sub-J932-Disc6_ses-J932-Disc6_image+ophys/d26d12b0-370f-4a49-b804-e138223713f2_external_file_0.mp4: OK
+2026-12-20 12:53:35,253 [    INFO] [662/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_1.avi: OK
+2026-12-20 12:53:35,321 [    INFO] [663/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/b79cb4ac-1171-4e4e-b58a-4097be426dfc_external_file_0.mp4: OK
+2026-12-20 12:53:35,388 [    INFO] [664/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_23.avi: OK
+2026-12-20 12:53:35,454 [    INFO] [665/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_6.avi: OK
+2026-12-20 12:53:35,522 [    INFO] [666/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_3.avi: OK
+2026-12-20 12:53:35,595 [    INFO] [667/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_24.avi: OK
+2026-12-20 12:53:35,666 [    INFO] [668/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_11.avi: OK
+2026-12-20 12:53:35,734 [    INFO] [669/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_33.avi: OK
+2026-12-20 12:53:35,801 [    INFO] [670/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_4.avi: OK
+2026-12-20 12:53:35,870 [    INFO] [671/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_8.avi: OK
+2026-12-20 12:53:35,937 [    INFO] [672/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_14.avi: OK
+2026-12-20 12:53:35,999 [    INFO] [673/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_30.avi: OK
+2026-12-20 12:53:36,067 [    INFO] [674/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_2.avi: OK
+2026-12-20 12:53:36,135 [    INFO] [675/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_36.avi: OK
+2026-12-20 12:53:36,201 [    INFO] [676/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_35.avi: OK
+2026-12-20 12:53:36,266 [    INFO] [677/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_21.avi: OK
+2026-12-20 12:53:36,332 [    INFO] [678/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_26.avi: OK
+2026-12-20 12:53:36,396 [    INFO] [679/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_38.avi: OK
+2026-12-20 12:53:36,457 [    INFO] [680/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_25.avi: OK
+2026-12-20 12:53:36,518 [    INFO] [681/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_18.avi: OK
+2026-12-20 12:53:36,585 [    INFO] [682/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_20.avi: OK
+2026-12-20 12:53:36,656 [    INFO] [683/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_32.avi: OK
+2026-12-20 12:53:36,728 [    INFO] [684/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_9.avi: OK
+2026-12-20 12:53:36,795 [    INFO] [685/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_17.avi: OK
+2026-12-20 12:53:36,868 [    INFO] [686/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_5.avi: OK
+2026-12-20 12:53:36,938 [    INFO] [687/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_7.avi: OK
+2026-12-20 12:53:37,007 [    INFO] [688/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_22.avi: OK
+2026-12-20 12:53:37,081 [    INFO] [689/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_16.avi: OK
+2026-12-20 12:53:37,150 [    INFO] [690/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_31.avi: OK
+2026-12-20 12:53:37,217 [    INFO] [691/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_15.avi: OK
+2026-12-20 12:53:37,288 [    INFO] [692/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_34.avi: OK
+2026-12-20 12:53:37,359 [    INFO] [693/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_0.avi: OK
+2026-12-20 12:53:37,427 [    INFO] [694/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_29.avi: OK
+2026-12-20 12:53:37,493 [    INFO] [695/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_37.avi: OK
+2026-12-20 12:53:37,562 [    INFO] [696/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_28.avi: OK
+2026-12-20 12:53:37,630 [    INFO] [697/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_13.avi: OK
+2026-12-20 12:53:37,704 [    INFO] [698/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_27.avi: OK
+2026-12-20 12:53:37,772 [    INFO] [699/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_12.avi: OK
+2026-12-20 12:53:37,838 [    INFO] [700/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_10.avi: OK
+2026-12-20 12:53:37,908 [    INFO] [701/706] sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES/sub-G2B1-C4-6886-L-jackalope-DISC6UNP+TONES_ses-G2B1-C4-6886_image+ophys/db3b2372-bb16-4ada-9563-d5d2066ff6c5_external_file_19.avi: OK
+2026-12-20 12:53:37,979 [    INFO] [702/706] sub-J908-Day4-RoomA-unconditioned/sub-J908-Day4-RoomA-unconditioned_ses-J908-Day4_image+ophys/eacb9c95-769a-46a0-b9ea-5650809c85f5_external_file_0.mp4: OK
+2026-12-20 12:53:38,053 [    INFO] [703/706] sub-J904-Day4-RoomB-unconditioned/sub-J904-Day4-RoomB-unconditioned_ses-J904-Day4_image+ophys/14ed2c66-09af-48db-bfd0-5941aedfb123_external_file_0.mp4: OK
+2026-12-20 12:53:38,125 [    INFO] [704/706] sub-J907-Day4-RoomA-unconditioned/sub-J907-Day4-RoomA-unconditioned_ses-J907-Day4_image+ophys/ed8ccd23-4b25-4c45-a8b8-6675b850c2dd_external_file_0.mp4: OK
+2026-12-20 12:53:38,199 [    INFO] [705/706] sub-K029-Day4-RoomB-conditioned/sub-K029-Day4-RoomB-conditioned_ses-K029-Day4_image+ophys/091a3e0c-e1b5-42b8-b9e7-a1e440dde2b8_external_file_0.mp4: OK
+2026-12-20 12:53:38,269 [    INFO] [706/706] sub-G3B2-J908-R-DISC5/sub-G3B2-J908-R-DISC5_ses-G3B2-J908_image+ophys/def26cfd-2192-4135-8e5e-f70525b37de1_external_file_0.mp4: OK
+2026-12-20 12:53:40,084 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1455
+By severity:
+  ERROR: 613
+  WARNING: 136
+  INFO: 706
+By validator:
+  nwbinspector: 747
+  dandi: 706
+  pynwb: 2
+By standard:
+  N/A: 747
+  DANDI-LAYOUT: 706
+  NWB: 2
+2026-12-20 12:53:40,085 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.50.40Z-3845.log
+2026-12-20 12:53:40,894 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.53.40Z-49796.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
